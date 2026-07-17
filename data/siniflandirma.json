@@ -1,0 +1,902 @@
+[
+  {
+    "evrak_id": "1",
+    "orijinal_dosya": "/kaggle/input/datasets/omercinaryaman/yunusveri/ornekveri/1.jpg",
+    "siniflandirma": {
+      "evrak_turu": "Mazeret İzni Dilekçesi",
+      "kategori": "ADM",
+      "hedef_birim": "INSAN KAYNAKLARI DAİRE BAŞKANLIĞI",
+      "gonderen": "AHMET YILMAZ (YAZILIN GELİŞTİRİCİ)",
+      "tarih": "01.05.2026",
+      "oncelik": "ACİL",
+      "eksiklik_var_mi": false,
+      "eksiklik_aciklama": null,
+      "ilgili_mevzuat": "Belirtilmemiş",
+      "yontem": "zero_shot_nli",
+      "kategori_skor": 0.353
+    },
+    "islendi": true
+  },
+  {
+    "evrak_id": "10",
+    "orijinal_dosya": "/kaggle/input/datasets/omercinaryaman/yunusveri/ornekveri/10.jpg",
+    "siniflandirma": {
+      "evrak_turu": "Terfi/Unvan Değişikliği Talebi",
+      "kategori": "FIN",
+      "hedef_birim": "IK /YÖNETİM KURULU",
+      "gonderen": "MELTEM YILDIZ (KIDEMLİ ANALİST)",
+      "tarih": "29.05.2026",
+      "oncelik": "DÜŞÜK",
+      "eksiklik_var_mi": false,
+      "eksiklik_aciklama": null,
+      "ilgili_mevzuat": "Belirtilmemiş",
+      "yontem": "zero_shot_nli",
+      "kategori_skor": 0.359
+    },
+    "islendi": true
+  },
+  {
+    "evrak_id": "11",
+    "orijinal_dosya": "/kaggle/input/datasets/omercinaryaman/yunusveri/ornekveri/11.jpg",
+    "siniflandirma": {
+      "evrak_turu": "İstifa Dilekçesi",
+      "kategori": "HR",
+      "hedef_birim": "INSAN KAYNAKLARI DAİRE BAŞKANLIĞI",
+      "gonderen": "HAKAN@EMAILCOM (E-POSTA",
+      "tarih": "30.05.2026",
+      "oncelik": "DÜŞÜK",
+      "eksiklik_var_mi": false,
+      "eksiklik_aciklama": null,
+      "ilgili_mevzuat": "Belirtilmemiş",
+      "yontem": "zero_shot_nli",
+      "kategori_skor": 0.415
+    },
+    "islendi": true
+  },
+  {
+    "evrak_id": "12",
+    "orijinal_dosya": "/kaggle/input/datasets/omercinaryaman/yunusveri/ornekveri/12.jpg",
+    "siniflandirma": {
+      "evrak_turu": "Adres Değişikliği Bildirimi",
+      "kategori": "ADM",
+      "hedef_birim": "INSAN KAYNAKLARI DAİRE BAŞKANLIĞI",
+      "gonderen": "BURAK.TAS@SIRKET.COMŞİRKET.COM",
+      "tarih": "11.05.2026",
+      "oncelik": "DÜŞÜK",
+      "eksiklik_var_mi": false,
+      "eksiklik_aciklama": null,
+      "ilgili_mevzuat": "Belirtilmemiş",
+      "yontem": "zero_shot_nli",
+      "kategori_skor": 0.265
+    },
+    "islendi": true
+  },
+  {
+    "evrak_id": "13",
+    "orijinal_dosya": "/kaggle/input/datasets/omercinaryaman/yunusveri/ornekveri/13.jpg",
+    "siniflandirma": {
+      "evrak_turu": "Fazla Mesai Onay Formu",
+      "kategori": "ADM",
+      "hedef_birim": "İK IDARI IşLER",
+      "gonderen": "TARIK TEKIN (YAZILIMCI)",
+      "tarih": "02.06.2026",
+      "oncelik": "DÜŞÜK",
+      "eksiklik_var_mi": true,
+      "eksiklik_aciklama": "Metinde 'ek belge' ifadesine rastlandı",
+      "ilgili_mevzuat": "Belirtilmemiş",
+      "yontem": "zero_shot_nli",
+      "kategori_skor": 0.304
+    },
+    "islendi": true
+  },
+  {
+    "evrak_id": "14",
+    "orijinal_dosya": "/kaggle/input/datasets/omercinaryaman/yunusveri/ornekveri/14.jpg",
+    "siniflandirma": {
+      "evrak_turu": "Terfi/Unvan Değişikliği Talebi",
+      "kategori": "HR",
+      "hedef_birim": "INSAN KAYNAKLARI DAİRE BAŞKANLIĞI",
+      "gonderen": "GAMZE NUR (ESKI ÇALIŞAN)",
+      "tarih": "03.06.2026",
+      "oncelik": "DÜŞÜK",
+      "eksiklik_var_mi": true,
+      "eksiklik_aciklama": "Metinde 'imza' ifadesine rastlandı",
+      "ilgili_mevzuat": "Belirtilmemiş",
+      "yontem": "zero_shot_nli",
+      "kategori_skor": 0.293
+    },
+    "islendi": true
+  },
+  {
+    "evrak_id": "15",
+    "orijinal_dosya": "/kaggle/input/datasets/omercinaryaman/yunusveri/ornekveri/15.jpg",
+    "siniflandirma": {
+      "evrak_turu": "Terfi/Unvan Değişikliği Talebi",
+      "kategori": "HR",
+      "hedef_birim": "INSAN KAYNAKLARI DAİRE BASKANLIĞI",
+      "gonderen": "KEMAL GENCE (ARŞIV SORUMLUSU)",
+      "tarih": "04.06.2026",
+      "oncelik": "DÜŞÜK",
+      "eksiklik_var_mi": false,
+      "eksiklik_aciklama": null,
+      "ilgili_mevzuat": "Belirtilmemiş",
+      "yontem": "zero_shot_nli",
+      "kategori_skor": 0.404
+    },
+    "islendi": true
+  },
+  {
+    "evrak_id": "16",
+    "orijinal_dosya": "/kaggle/input/datasets/omercinaryaman/yunusveri/ornekveri/16.png",
+    "siniflandirma": {
+      "evrak_turu": "İstifa Dilekçesi",
+      "kategori": "ADM",
+      "hedef_birim": "INSAN KAYNAKLARI DAİRE BAŞKANLIĞI",
+      "gonderen": "MERVE SOLMAZ (HALKLA lLİŞKİLER)",
+      "tarih": "15.06.2026",
+      "oncelik": "YÜKSEK",
+      "eksiklik_var_mi": false,
+      "eksiklik_aciklama": null,
+      "ilgili_mevzuat": "Belirtilmemiş",
+      "yontem": "zero_shot_nli",
+      "kategori_skor": 0.254
+    },
+    "islendi": true
+  },
+  {
+    "evrak_id": "17",
+    "orijinal_dosya": "/kaggle/input/datasets/omercinaryaman/yunusveri/ornekveri/17.png",
+    "siniflandirma": {
+      "evrak_turu": "Terfi/Unvan Değişikliği Talebi",
+      "kategori": "HR",
+      "hedef_birim": "INSAN KAYNAKLARI DAİRE BAŞKANLIĞI",
+      "gonderen": "BANU GÖK (MÜŞTERİ TEMSİLCİSİ)",
+      "tarih": "18.06.2026",
+      "oncelik": "DÜŞÜK",
+      "eksiklik_var_mi": false,
+      "eksiklik_aciklama": null,
+      "ilgili_mevzuat": "Belirtilmemiş",
+      "yontem": "zero_shot_nli",
+      "kategori_skor": 0.286
+    },
+    "islendi": true
+  },
+  {
+    "evrak_id": "18",
+    "orijinal_dosya": "/kaggle/input/datasets/omercinaryaman/yunusveri/ornekveri/18.png",
+    "siniflandirma": {
+      "evrak_turu": "Adres Değişikliği Bildirimi",
+      "kategori": "HR",
+      "hedef_birim": "INSAN KAYNAKLARI DAİRE BAŞKANLIĞI",
+      "gonderen": "OKTAY KARA (ARŞIV GÖREVLIsI)",
+      "tarih": "20.06.2026",
+      "oncelik": "DÜŞÜK",
+      "eksiklik_var_mi": false,
+      "eksiklik_aciklama": null,
+      "ilgili_mevzuat": "Belirtilmemiş",
+      "yontem": "zero_shot_nli",
+      "kategori_skor": 0.353
+    },
+    "islendi": true
+  },
+  {
+    "evrak_id": "19",
+    "orijinal_dosya": "/kaggle/input/datasets/omercinaryaman/yunusveri/ornekveri/19.png",
+    "siniflandirma": {
+      "evrak_turu": "Fazla Mesai Onay Formu",
+      "kategori": "FIN",
+      "hedef_birim": "SATIN ALMA DAİRE BAŞKANLIĞI",
+      "gonderen": "BlLGI İŞLEN DAİRE BAŞKANLIĞI",
+      "tarih": "12.04.2026",
+      "oncelik": "ACİL",
+      "eksiklik_var_mi": false,
+      "eksiklik_aciklama": null,
+      "ilgili_mevzuat": "Belirtilmemiş",
+      "yontem": "zero_shot_nli",
+      "kategori_skor": 0.303
+    },
+    "islendi": true
+  },
+  {
+    "evrak_id": "2",
+    "orijinal_dosya": "/kaggle/input/datasets/omercinaryaman/yunusveri/ornekveri/2.jpg",
+    "siniflandirma": {
+      "evrak_turu": "Yıllık İzin Talep Formu",
+      "kategori": "FIN",
+      "hedef_birim": "INSAN KAYNAKLARI DAİRE BAŞKANLIĞI",
+      "gonderen": "ELİF KAYA (PAZARLAMA UZMANI)",
+      "tarih": "10.05.2026",
+      "oncelik": "DÜŞÜK",
+      "eksiklik_var_mi": false,
+      "eksiklik_aciklama": null,
+      "ilgili_mevzuat": "Belirtilmemiş",
+      "yontem": "zero_shot_nli",
+      "kategori_skor": 0.359
+    },
+    "islendi": true
+  },
+  {
+    "evrak_id": "20",
+    "orijinal_dosya": "/kaggle/input/datasets/omercinaryaman/yunusveri/ornekveri/20.png",
+    "siniflandirma": {
+      "evrak_turu": "İstifa Dilekçesi",
+      "kategori": "ADM",
+      "hedef_birim": "MUHASEBE VE FINANS DAIREsI",
+      "gonderen": "ABC TEKNOLOJI LTD. ŞTİ:",
+      "tarih": "14.04.2026",
+      "oncelik": "YÜKSEK",
+      "eksiklik_var_mi": true,
+      "eksiklik_aciklama": "Metinde 'imza' ifadesine rastlandı",
+      "ilgili_mevzuat": "Belirtilmemiş",
+      "yontem": "zero_shot_nli",
+      "kategori_skor": 0.358
+    },
+    "islendi": true
+  },
+  {
+    "evrak_id": "21",
+    "orijinal_dosya": "/kaggle/input/datasets/omercinaryaman/yunusveri/ornekveri/21.png",
+    "siniflandirma": {
+      "evrak_turu": "Terfi/Unvan Değişikliği Talebi",
+      "kategori": "FIN",
+      "hedef_birim": "SATIN ALMA DAİRE BAŞKANLIĞI",
+      "gonderen": "XYZ GUVENLIK sISTEMLERI",
+      "tarih": "16.04.2026",
+      "oncelik": "DÜŞÜK",
+      "eksiklik_var_mi": false,
+      "eksiklik_aciklama": null,
+      "ilgili_mevzuat": "Belirtilmemiş",
+      "yontem": "zero_shot_nli",
+      "kategori_skor": 0.489
+    },
+    "islendi": true
+  },
+  {
+    "evrak_id": "22",
+    "orijinal_dosya": "/kaggle/input/datasets/omercinaryaman/yunusveri/ornekveri/22.png",
+    "siniflandirma": {
+      "evrak_turu": "Terfi/Unvan Değişikliği Talebi",
+      "kategori": "FIN",
+      "hedef_birim": "STRATEJİ GELIşTIRME DAİRESİ",
+      "gonderen": "SERKAM ARSLAN (PROJE",
+      "tarih": "18.04.2026",
+      "oncelik": "ACİL",
+      "eksiklik_var_mi": false,
+      "eksiklik_aciklama": null,
+      "ilgili_mevzuat": "Belirtilmemiş",
+      "yontem": "zero_shot_nli",
+      "kategori_skor": 0.433
+    },
+    "islendi": true
+  },
+  {
+    "evrak_id": "23",
+    "orijinal_dosya": "/kaggle/input/datasets/omercinaryaman/yunusveri/ornekveri/23.png",
+    "siniflandirma": {
+      "evrak_turu": "Terfi/Unvan Değişikliği Talebi",
+      "kategori": "FIN",
+      "hedef_birim": "FEN lşLERI DAİRESİ",
+      "gonderen": "MÜŞAVIR FIRMA (DENETÇI)",
+      "tarih": "20.04.2026",
+      "oncelik": "YÜKSEK",
+      "eksiklik_var_mi": false,
+      "eksiklik_aciklama": null,
+      "ilgili_mevzuat": "Belirtilmemiş",
+      "yontem": "zero_shot_nli",
+      "kategori_skor": 0.318
+    },
+    "islendi": true
+  },
+  {
+    "evrak_id": "24",
+    "orijinal_dosya": "/kaggle/input/datasets/omercinaryaman/yunusveri/ornekveri/24.png",
+    "siniflandirma": {
+      "evrak_turu": "Terfi/Unvan Değişikliği Talebi",
+      "kategori": "ADM",
+      "hedef_birim": "STRATEJİ GELIşTIRME DAİRESİ",
+      "gonderen": "KUTUPHANE VE DOKUMANTASYON",
+      "tarih": "22.04.2026",
+      "oncelik": "ACİL",
+      "eksiklik_var_mi": false,
+      "eksiklik_aciklama": null,
+      "ilgili_mevzuat": "Belirtilmemiş",
+      "yontem": "zero_shot_nli",
+      "kategori_skor": 0.426
+    },
+    "islendi": true
+  },
+  {
+    "evrak_id": "25",
+    "orijinal_dosya": "/kaggle/input/datasets/omercinaryaman/yunusveri/ornekveri/25.png",
+    "siniflandirma": {
+      "evrak_turu": "Terfi/Unvan Değişikliği Talebi",
+      "kategori": "FIN",
+      "hedef_birim": "SATIN ALMA DAİRE BAŞKANLIĞI",
+      "gonderen": "HUKUK MÜŞAVIRLIĞİ",
+      "tarih": "24.04.2026",
+      "oncelik": "DÜŞÜK",
+      "eksiklik_var_mi": true,
+      "eksiklik_aciklama": "Metinde 'imza' ifadesine rastlandı",
+      "ilgili_mevzuat": "Belirtilmemiş",
+      "yontem": "zero_shot_nli",
+      "kategori_skor": 0.255
+    },
+    "islendi": true
+  },
+  {
+    "evrak_id": "26",
+    "orijinal_dosya": "/kaggle/input/datasets/omercinaryaman/yunusveri/ornekveri/26.png",
+    "siniflandirma": {
+      "evrak_turu": "Terfi/Unvan Değişikliği Talebi",
+      "kategori": "ADM",
+      "hedef_birim": "MUHASEBE / FINANS BIRIMI",
+      "gonderen": "DESTEK HIZMETLERI BlRİMI",
+      "tarih": "26.04.2026",
+      "oncelik": "YÜKSEK",
+      "eksiklik_var_mi": false,
+      "eksiklik_aciklama": null,
+      "ilgili_mevzuat": "Belirtilmemiş",
+      "yontem": "zero_shot_nli",
+      "kategori_skor": 0.301
+    },
+    "islendi": true
+  },
+  {
+    "evrak_id": "27",
+    "orijinal_dosya": "/kaggle/input/datasets/omercinaryaman/yunusveri/ornekveri/27.png",
+    "siniflandirma": {
+      "evrak_turu": "Terfi/Unvan Değişikliği Talebi",
+      "kategori": "ADM",
+      "hedef_birim": "MUHASEBE VE FINANS DAIREsI",
+      "gonderen": "GLOBAL INŞAAT A.$.",
+      "tarih": "28.04.2026",
+      "oncelik": "DÜŞÜK",
+      "eksiklik_var_mi": false,
+      "eksiklik_aciklama": null,
+      "ilgili_mevzuat": "Belirtilmemiş",
+      "yontem": "zero_shot_nli",
+      "kategori_skor": 0.349
+    },
+    "islendi": true
+  },
+  {
+    "evrak_id": "28",
+    "orijinal_dosya": "/kaggle/input/datasets/omercinaryaman/yunusveri/ornekveri/28.png",
+    "siniflandirma": {
+      "evrak_turu": "Terfi/Unvan Değişikliği Talebi",
+      "kategori": "FIN",
+      "hedef_birim": "TAŞINIR MAL KONTROL OFIsI",
+      "gonderen": "IDARİ İŞLER SORUMLUSU",
+      "tarih": "30.04.2026",
+      "oncelik": "ORTA",
+      "eksiklik_var_mi": false,
+      "eksiklik_aciklama": null,
+      "ilgili_mevzuat": "Belirtilmemiş",
+      "yontem": "zero_shot_nli",
+      "kategori_skor": 0.533
+    },
+    "islendi": true
+  },
+  {
+    "evrak_id": "29",
+    "orijinal_dosya": "/kaggle/input/datasets/omercinaryaman/yunusveri/ornekveri/29.png",
+    "siniflandirma": {
+      "evrak_turu": "Terfi/Unvan Değişikliği Talebi",
+      "kategori": "ADM",
+      "hedef_birim": "STRATEJİ GELIşTIRME DAİRESİ",
+      "gonderen": "BlLGI IşLEM DAİRESİ",
+      "tarih": "02.05.2026",
+      "oncelik": "ACİL",
+      "eksiklik_var_mi": false,
+      "eksiklik_aciklama": null,
+      "ilgili_mevzuat": "Belirtilmemiş",
+      "yontem": "zero_shot_nli",
+      "kategori_skor": 0.306
+    },
+    "islendi": true
+  },
+  {
+    "evrak_id": "3",
+    "orijinal_dosya": "/kaggle/input/datasets/omercinaryaman/yunusveri/ornekveri/3.jpg",
+    "siniflandirma": {
+      "evrak_turu": "Sağlık Raporu Bildirimi",
+      "kategori": "HR",
+      "hedef_birim": "INSAN KAYNAKLARI DAİRE BAŞKANLIĞI",
+      "gonderen": "MURAT DEMİR (SISTEN YÖNETIcİsI)",
+      "tarih": "12.05.2026",
+      "oncelik": "DÜŞÜK",
+      "eksiklik_var_mi": false,
+      "eksiklik_aciklama": null,
+      "ilgili_mevzuat": "Belirtilmemiş",
+      "yontem": "zero_shot_nli",
+      "kategori_skor": 0.491
+    },
+    "islendi": true
+  },
+  {
+    "evrak_id": "30",
+    "orijinal_dosya": "/kaggle/input/datasets/omercinaryaman/yunusveri/ornekveri/30.png",
+    "siniflandirma": {
+      "evrak_turu": "Terfi/Unvan Değişikliği Talebi",
+      "kategori": "FIN",
+      "hedef_birim": "HARCAMA YETKILIsI (GENEL SEKRETER)",
+      "gonderen": "SATIN ALMA ŞUBESI",
+      "tarih": "04.05.2026",
+      "oncelik": "ACİL",
+      "eksiklik_var_mi": false,
+      "eksiklik_aciklama": null,
+      "ilgili_mevzuat": "Belirtilmemiş",
+      "yontem": "zero_shot_nli",
+      "kategori_skor": 0.55
+    },
+    "islendi": true
+  },
+  {
+    "evrak_id": "31",
+    "orijinal_dosya": "/kaggle/input/datasets/omercinaryaman/yunusveri/ornekveri/31.png",
+    "siniflandirma": {
+      "evrak_turu": "Terfi/Unvan Değişikliği Talebi",
+      "kategori": "HR",
+      "hedef_birim": "MUHASEBE BlRIMI",
+      "gonderen": "MEHMET CAN (UZMAN)",
+      "tarih": "06.05.2026",
+      "oncelik": "YÜKSEK",
+      "eksiklik_var_mi": true,
+      "eksiklik_aciklama": "Metinde 'eksik' ifadesine rastlandı",
+      "ilgili_mevzuat": "Belirtilmemiş",
+      "yontem": "zero_shot_nli",
+      "kategori_skor": 0.341
+    },
+    "islendi": true
+  },
+  {
+    "evrak_id": "32",
+    "orijinal_dosya": "/kaggle/input/datasets/omercinaryaman/yunusveri/ornekveri/32.png",
+    "siniflandirma": {
+      "evrak_turu": "Terfi/Unvan Değişikliği Talebi",
+      "kategori": "HR",
+      "hedef_birim": "FINANS MUHASEBE DAİRESİ",
+      "gonderen": "İK BORDRO BlRIMI",
+      "tarih": "08.05.2026",
+      "oncelik": "YÜKSEK",
+      "eksiklik_var_mi": false,
+      "eksiklik_aciklama": null,
+      "ilgili_mevzuat": "Belirtilmemiş",
+      "yontem": "zero_shot_nli",
+      "kategori_skor": 0.317
+    },
+    "islendi": true
+  },
+  {
+    "evrak_id": "33",
+    "orijinal_dosya": "/kaggle/input/datasets/omercinaryaman/yunusveri/ornekveri/33.png",
+    "siniflandirma": {
+      "evrak_turu": "Terfi/Unvan Değişikliği Talebi",
+      "kategori": "ADM",
+      "hedef_birim": "GELIRLERIFINANS BşRIMI",
+      "gonderen": "ENGELLI IsTIHDAM DERNEĞI",
+      "tarih": "10.05.2026",
+      "oncelik": "ORTA",
+      "eksiklik_var_mi": false,
+      "eksiklik_aciklama": null,
+      "ilgili_mevzuat": "Belirtilmemiş",
+      "yontem": "zero_shot_nli",
+      "kategori_skor": 0.284
+    },
+    "islendi": true
+  },
+  {
+    "evrak_id": "34",
+    "orijinal_dosya": "/kaggle/input/datasets/omercinaryaman/yunusveri/ornekveri/34.pdf",
+    "siniflandirma": {
+      "evrak_turu": "Eğitim Katılım Talebi",
+      "kategori": "FIN",
+      "hedef_birim": "SATIN ALMA DAİRE BAŞKANLIĞI",
+      "gonderen": "Belirtilmemiş",
+      "tarih": "12.05.2026",
+      "oncelik": "ORTA",
+      "eksiklik_var_mi": false,
+      "eksiklik_aciklama": null,
+      "ilgili_mevzuat": "Belirtilmemiş",
+      "yontem": "zero_shot_nli",
+      "kategori_skor": 0.624
+    },
+    "islendi": true
+  },
+  {
+    "evrak_id": "35",
+    "orijinal_dosya": "/kaggle/input/datasets/omercinaryaman/yunusveri/ornekveri/35.pdf",
+    "siniflandirma": {
+      "evrak_turu": "Terfi/Unvan Değişikliği Talebi",
+      "kategori": "FIN",
+      "hedef_birim": "MUHASEBE VE FİNANS DAİRESİ",
+      "gonderen": "Belirtilmemiş",
+      "tarih": "14.05.2026",
+      "oncelik": "YÜKSEK",
+      "eksiklik_var_mi": false,
+      "eksiklik_aciklama": null,
+      "ilgili_mevzuat": "Belirtilmemiş",
+      "yontem": "zero_shot_nli",
+      "kategori_skor": 0.369
+    },
+    "islendi": true
+  },
+  {
+    "evrak_id": "36",
+    "orijinal_dosya": "/kaggle/input/datasets/omercinaryaman/yunusveri/ornekveri/36.pdf",
+    "siniflandirma": {
+      "evrak_turu": "Adres Değişikliği Bildirimi",
+      "kategori": "ADM",
+      "hedef_birim": "BASIN VE HALKLA İLİŞKİLER BİRİMİ",
+      "gonderen": "Belirtilmemiş",
+      "tarih": "15.04.2026",
+      "oncelik": "ORTA",
+      "eksiklik_var_mi": false,
+      "eksiklik_aciklama": null,
+      "ilgili_mevzuat": "Belirtilmemiş",
+      "yontem": "zero_shot_nli",
+      "kategori_skor": 0.471
+    },
+    "islendi": true
+  },
+  {
+    "evrak_id": "37",
+    "orijinal_dosya": "/kaggle/input/datasets/omercinaryaman/yunusveri/ornekveri/37.pdf",
+    "siniflandirma": {
+      "evrak_turu": "Terfi/Unvan Değişikliği Talebi",
+      "kategori": "HR",
+      "hedef_birim": "BİLGİ İŞLEN DAİRE BAŞKANLIĞI",
+      "gonderen": "Belirtilmemiş",
+      "tarih": "17.04.2026",
+      "oncelik": "DÜŞÜK",
+      "eksiklik_var_mi": false,
+      "eksiklik_aciklama": null,
+      "ilgili_mevzuat": "Belirtilmemiş",
+      "yontem": "zero_shot_nli",
+      "kategori_skor": 0.339
+    },
+    "islendi": true
+  },
+  {
+    "evrak_id": "38",
+    "orijinal_dosya": "/kaggle/input/datasets/omercinaryaman/yunusveri/ornekveri/38.pdf",
+    "siniflandirma": {
+      "evrak_turu": "Terfi/Unvan Değişikliği Talebi",
+      "kategori": "ADM",
+      "hedef_birim": "HUKUK MÜŞAVİRLİĞİ / ENCÜMEN",
+      "gonderen": "Belirtilmemiş",
+      "tarih": "12.05.2026",
+      "oncelik": "DÜŞÜK",
+      "eksiklik_var_mi": false,
+      "eksiklik_aciklama": null,
+      "ilgili_mevzuat": "Belirtilmemiş",
+      "yontem": "zero_shot_nli",
+      "kategori_skor": 0.278
+    },
+    "islendi": true
+  },
+  {
+    "evrak_id": "39",
+    "orijinal_dosya": "/kaggle/input/datasets/omercinaryaman/yunusveri/ornekveri/39.pdf",
+    "siniflandirma": {
+      "evrak_turu": "Terfi/Unvan Değişikliği Talebi",
+      "kategori": "HR",
+      "hedef_birim": "GENEL SEKRETERLİK / HUKUK",
+      "gonderen": "Belirtilmemiş",
+      "tarih": "20.04.2026",
+      "oncelik": "DÜŞÜK",
+      "eksiklik_var_mi": true,
+      "eksiklik_aciklama": "Metinde 'imza' ifadesine rastlandı",
+      "ilgili_mevzuat": "Belirtilmemiş",
+      "yontem": "zero_shot_nli",
+      "kategori_skor": 0.294
+    },
+    "islendi": true
+  },
+  {
+    "evrak_id": "4",
+    "orijinal_dosya": "/kaggle/input/datasets/omercinaryaman/yunusveri/ornekveri/4.jpg",
+    "siniflandirma": {
+      "evrak_turu": "İstifa Dilekçesi",
+      "kategori": "ADM",
+      "hedef_birim": "INSAN KAYNAKLARI DAİRE BAŞKANLIĞI",
+      "gonderen": "CANER ÖZ (VERI ANALISTI)",
+      "tarih": "15.05.2026",
+      "oncelik": "YÜKSEK",
+      "eksiklik_var_mi": false,
+      "eksiklik_aciklama": null,
+      "ilgili_mevzuat": "Belirtilmemiş",
+      "yontem": "zero_shot_nli",
+      "kategori_skor": 0.285
+    },
+    "islendi": true
+  },
+  {
+    "evrak_id": "40",
+    "orijinal_dosya": "/kaggle/input/datasets/omercinaryaman/yunusveri/ornekveri/40.pdf",
+    "siniflandirma": {
+      "evrak_turu": "Adres Değişikliği Bildirimi",
+      "kategori": "HR",
+      "hedef_birim": "HUKUK / KVKK KOMİTESİ",
+      "gonderen": "Belirtilmemiş",
+      "tarih": "06.05.2026",
+      "oncelik": "ACİL",
+      "eksiklik_var_mi": false,
+      "eksiklik_aciklama": null,
+      "ilgili_mevzuat": "Belirtilmemiş",
+      "yontem": "zero_shot_nli",
+      "kategori_skor": 0.541
+    },
+    "islendi": true
+  },
+  {
+    "evrak_id": "41",
+    "orijinal_dosya": "/kaggle/input/datasets/omercinaryaman/yunusveri/ornekveri/41.pdf",
+    "siniflandirma": {
+      "evrak_turu": "Terfi/Unvan Değişikliği Talebi",
+      "kategori": "ADM",
+      "hedef_birim": "İDARİ VE MALİ İŞLER / KOMİSYON",
+      "gonderen": "Belirtilmemiş",
+      "tarih": "24.04.2026",
+      "oncelik": "DÜŞÜK",
+      "eksiklik_var_mi": false,
+      "eksiklik_aciklama": null,
+      "ilgili_mevzuat": "Belirtilmemiş",
+      "yontem": "zero_shot_nli",
+      "kategori_skor": 0.378
+    },
+    "islendi": true
+  },
+  {
+    "evrak_id": "42",
+    "orijinal_dosya": "/kaggle/input/datasets/omercinaryaman/yunusveri/ornekveri/42.pdf",
+    "siniflandirma": {
+      "evrak_turu": "Terfi/Unvan Değişikliği Talebi",
+      "kategori": "ADM",
+      "hedef_birim": "BASIN VE HALKLA İLİŞKİLER BİRİMİ",
+      "gonderen": "Belirtilmemiş",
+      "tarih": "26.04.2026",
+      "oncelik": "ORTA",
+      "eksiklik_var_mi": false,
+      "eksiklik_aciklama": null,
+      "ilgili_mevzuat": "Belirtilmemiş",
+      "yontem": "zero_shot_nli",
+      "kategori_skor": 0.626
+    },
+    "islendi": true
+  },
+  {
+    "evrak_id": "43",
+    "orijinal_dosya": "/kaggle/input/datasets/omercinaryaman/yunusveri/ornekveri/43.pdf",
+    "siniflandirma": {
+      "evrak_turu": "Terfi/Unvan Değişikliği Talebi",
+      "kategori": "HR",
+      "hedef_birim": "YAZILIN ŞUBE MÜDÜRLÜĞÜ",
+      "gonderen": "Belirtilmemiş",
+      "tarih": "28.04.2026",
+      "oncelik": "DÜŞÜK",
+      "eksiklik_var_mi": false,
+      "eksiklik_aciklama": null,
+      "ilgili_mevzuat": "Belirtilmemiş",
+      "yontem": "zero_shot_nli",
+      "kategori_skor": 0.403
+    },
+    "islendi": true
+  },
+  {
+    "evrak_id": "44",
+    "orijinal_dosya": "/kaggle/input/datasets/omercinaryaman/yunusveri/ornekveri/44.pdf",
+    "siniflandirma": {
+      "evrak_turu": "İstifa Dilekçesi",
+      "kategori": "ADM",
+      "hedef_birim": "HUKUK MÜŞAVİRLİĞİ",
+      "gonderen": "Belirtilmemiş",
+      "tarih": "30.04.2026",
+      "oncelik": "YÜKSEK",
+      "eksiklik_var_mi": false,
+      "eksiklik_aciklama": null,
+      "ilgili_mevzuat": "Belirtilmemiş",
+      "yontem": "zero_shot_nli",
+      "kategori_skor": 0.393
+    },
+    "islendi": true
+  },
+  {
+    "evrak_id": "45",
+    "orijinal_dosya": "/kaggle/input/datasets/omercinaryaman/yunusveri/ornekveri/45.pdf",
+    "siniflandirma": {
+      "evrak_turu": "Terfi/Unvan Değişikliği Talebi",
+      "kategori": "FIN",
+      "hedef_birim": "BİLGİ İŞLEN (WEB BİRİMİ)",
+      "gonderen": "Belirtilmemiş",
+      "tarih": "04.05.2026",
+      "oncelik": "DÜŞÜK",
+      "eksiklik_var_mi": false,
+      "eksiklik_aciklama": null,
+      "ilgili_mevzuat": "Belirtilmemiş",
+      "yontem": "zero_shot_nli",
+      "kategori_skor": 0.246
+    },
+    "islendi": true
+  },
+  {
+    "evrak_id": "46",
+    "orijinal_dosya": "/kaggle/input/datasets/omercinaryaman/yunusveri/ornekveri/46.pdf",
+    "siniflandirma": {
+      "evrak_turu": "Adres Değişikliği Bildirimi",
+      "kategori": "ADM",
+      "hedef_birim": "BASIN VE HALKLA İLİŞKİLER BİRİMİ",
+      "gonderen": "Belirtilmemiş",
+      "tarih": "08.05.2026",
+      "oncelik": "DÜŞÜK",
+      "eksiklik_var_mi": false,
+      "eksiklik_aciklama": null,
+      "ilgili_mevzuat": "Belirtilmemiş",
+      "yontem": "zero_shot_nli",
+      "kategori_skor": 0.615
+    },
+    "islendi": true
+  },
+  {
+    "evrak_id": "47",
+    "orijinal_dosya": "/kaggle/input/datasets/omercinaryaman/yunusveri/ornekveri/47.pdf",
+    "siniflandirma": {
+      "evrak_turu": "Terfi/Unvan Değişikliği Talebi",
+      "kategori": "FIN",
+      "hedef_birim": "HUKUK MÜŞAVİRLİĞİ / ZABITA",
+      "gonderen": "Belirtilmemiş",
+      "tarih": "12.05.2026",
+      "oncelik": "ACİL",
+      "eksiklik_var_mi": false,
+      "eksiklik_aciklama": null,
+      "ilgili_mevzuat": "Belirtilmemiş",
+      "yontem": "zero_shot_nli",
+      "kategori_skor": 0.38
+    },
+    "islendi": true
+  },
+  {
+    "evrak_id": "48",
+    "orijinal_dosya": "/kaggle/input/datasets/omercinaryaman/yunusveri/ornekveri/48.pdf",
+    "siniflandirma": {
+      "evrak_turu": "Adres Değişikliği Bildirimi",
+      "kategori": "ADM",
+      "hedef_birim": "HUKUK / KVKK KOMİTESİ",
+      "gonderen": "Belirtilmemiş",
+      "tarih": "14.05.2026",
+      "oncelik": "DÜŞÜK",
+      "eksiklik_var_mi": false,
+      "eksiklik_aciklama": null,
+      "ilgili_mevzuat": "Belirtilmemiş",
+      "yontem": "zero_shot_nli",
+      "kategori_skor": 0.359
+    },
+    "islendi": true
+  },
+  {
+    "evrak_id": "49",
+    "orijinal_dosya": "/kaggle/input/datasets/omercinaryaman/yunusveri/ornekveri/49.pdf",
+    "siniflandirma": {
+      "evrak_turu": "Adres Değişikliği Bildirimi",
+      "kategori": "FIN",
+      "hedef_birim": "RUHSAT VE DENETİN MÜDÜRLÜĞÜ",
+      "gonderen": "Belirtilmemiş",
+      "tarih": "16.05.2026",
+      "oncelik": "DÜŞÜK",
+      "eksiklik_var_mi": false,
+      "eksiklik_aciklama": null,
+      "ilgili_mevzuat": "Belirtilmemiş",
+      "yontem": "zero_shot_nli",
+      "kategori_skor": 0.262
+    },
+    "islendi": true
+  },
+  {
+    "evrak_id": "5",
+    "orijinal_dosya": "/kaggle/input/datasets/omercinaryaman/yunusveri/ornekveri/5.jpg",
+    "siniflandirma": {
+      "evrak_turu": "Masraf Beyan Formu",
+      "kategori": "FIN",
+      "hedef_birim": "FINANS / İK BIRIMI",
+      "gonderen": "ZEYNEP AVCI (SATIŞ TEMSILCIs)",
+      "tarih": "20.05.2026",
+      "oncelik": "DÜŞÜK",
+      "eksiklik_var_mi": false,
+      "eksiklik_aciklama": null,
+      "ilgili_mevzuat": "Belirtilmemiş",
+      "yontem": "zero_shot_nli",
+      "kategori_skor": 0.387
+    },
+    "islendi": true
+  },
+  {
+    "evrak_id": "50",
+    "orijinal_dosya": "/kaggle/input/datasets/omercinaryaman/yunusveri/ornekveri/50.pdf",
+    "siniflandirma": {
+      "evrak_turu": "Terfi/Unvan Değişikliği Talebi",
+      "kategori": "FIN",
+      "hedef_birim": "ARŞİV ŞUBE MÜDÜRLÜĞÜ",
+      "gonderen": "Belirtilmemiş",
+      "tarih": "18.05.2026",
+      "oncelik": "DÜŞÜK",
+      "eksiklik_var_mi": false,
+      "eksiklik_aciklama": null,
+      "ilgili_mevzuat": "Belirtilmemiş",
+      "yontem": "zero_shot_nli",
+      "kategori_skor": 0.315
+    },
+    "islendi": true
+  },
+  {
+    "evrak_id": "6",
+    "orijinal_dosya": "/kaggle/input/datasets/omercinaryaman/yunusveri/ornekveri/6.jpg",
+    "siniflandirma": {
+      "evrak_turu": "Adres Değişikliği Bildirimi",
+      "kategori": "ADM",
+      "hedef_birim": "INSAN KAYNAKLARI DAİRE BAŞKANLIĞI",
+      "gonderen": "SELIN BAL (GRAFIKER)",
+      "tarih": "22.05.2026",
+      "oncelik": "ACİL",
+      "eksiklik_var_mi": false,
+      "eksiklik_aciklama": null,
+      "ilgili_mevzuat": "Belirtilmemiş",
+      "yontem": "zero_shot_nli",
+      "kategori_skor": 0.274
+    },
+    "islendi": true
+  },
+  {
+    "evrak_id": "7",
+    "orijinal_dosya": "/kaggle/input/datasets/omercinaryaman/yunusveri/ornekveri/7.jpg",
+    "siniflandirma": {
+      "evrak_turu": "Eğitim Katılım Talebi",
+      "kategori": "ADM",
+      "hedef_birim": "IK - EĞlTIM DAlRESI",
+      "gonderen": "ÖMER FARUK (STAJYER)",
+      "tarih": "25.05.2026",
+      "oncelik": "DÜŞÜK",
+      "eksiklik_var_mi": false,
+      "eksiklik_aciklama": null,
+      "ilgili_mevzuat": "Belirtilmemiş",
+      "yontem": "zero_shot_nli",
+      "kategori_skor": 0.364
+    },
+    "islendi": true
+  },
+  {
+    "evrak_id": "8",
+    "orijinal_dosya": "/kaggle/input/datasets/omercinaryaman/yunusveri/ornekveri/8.jpg",
+    "siniflandirma": {
+      "evrak_turu": "Doğum İzni Talebi",
+      "kategori": "HR",
+      "hedef_birim": "INSAN KAYNAKLARI DAİRE BAŞKANLIĞI",
+      "gonderen": "AYŞE ŞEN (İK UZMANI)",
+      "tarih": "26.05.2026",
+      "oncelik": "DÜŞÜK",
+      "eksiklik_var_mi": false,
+      "eksiklik_aciklama": null,
+      "ilgili_mevzuat": "Belirtilmemiş",
+      "yontem": "zero_shot_nli",
+      "kategori_skor": 0.336
+    },
+    "islendi": true
+  },
+  {
+    "evrak_id": "9",
+    "orijinal_dosya": "/kaggle/input/datasets/omercinaryaman/yunusveri/ornekveri/9.jpg",
+    "siniflandirma": {
+      "evrak_turu": "Fazla Mesai Onay Formu",
+      "kategori": "ADM",
+      "hedef_birim": "INSAN KAYNAKLARI DAİRE BAŞKANLIĞI",
+      "gonderen": "KADIR GÜLER (TEKNISYEN)",
+      "tarih": "28.05.2026",
+      "oncelik": "DÜŞÜK",
+      "eksiklik_var_mi": false,
+      "eksiklik_aciklama": null,
+      "ilgili_mevzuat": "Belirtilmemiş",
+      "yontem": "zero_shot_nli",
+      "kategori_skor": 0.306
+    },
+    "islendi": true
+  }
+]

@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kamu Evrak ve Yazışma Süreçleri Karar Destek Sistemi</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #f1f5f9; border-radius: 4px; }
+        ::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 4px; }
+        ::-webkit-scrollbar-thumb:hover { background: #94a3b8; }
+    </style>
+</head>
+<body class="bg-slate-100 text-slate-800 p-4 font-sans h-screen flex flex-col gap-4 overflow-hidden">
+
+    <!-- Header -->
+    <header class="bg-slate-900 text-white rounded-xl shadow-md p-4 flex justify-between items-center shrink-0">
+        <div class="flex items-center gap-3">
+            <div class="bg-blue-500 p-2 rounded-lg">
+                <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path></svg>
+            </div>
+            <div>
+                <h1 class="text-xl font-bold tracking-wide">KAMU EVRAK VE YAZIŞMA SÜREÇLERİ</h1>
+                <p class="text-xs text-slate-400">Akıllı Agent Destek Sistemi v2.4</p>
+            </div>
+        </div>
+        <div class="flex items-center gap-4 text-sm">
+            <span class="flex items-center gap-2 text-emerald-400 bg-slate-800 px-3 py-1.5 rounded-full">
+                <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span> AI Motoru Aktif
+            </span>
+            <div class="flex items-center gap-2">
+                <div class="w-8 h-8 rounded-full bg-slate-700 flex items-center justify-center font-bold">HA</div>
+                <span>Mahmud (Admin)</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Workspace -->
+    <main class="flex gap-4 flex-1 h-full overflow-hidden">
+        
+        <!-- Left Column: Evrak Listesi -->
+        <section class="w-1/4 flex flex-col gap-4">
+            <div class="bg-white rounded-xl shadow-sm border border-slate-200 p-4 shrink-0 text-center">
+                <button class="w-full bg-blue-600 hover:bg-blue-700 text-white py-3 rounded-lg font-medium transition flex justify-center items-center gap-2">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-8l-4-4m0 0L8 8m4-4v12"></path></svg>
+                    Yeni Evrak Yükle
+                </button>
+            </div>
+            
+            <div class="bg-white rounded-xl shadow-sm border border-slate-200 flex-1 flex flex-col overflow-hidden">
+                <div class="p-4 border-b border-slate-100 bg-slate-50">
+                    <h2 class="font-bold text-slate-700 text-sm">Gelen Evrak Kutusu</h2>
+                </div>
+                <div class="flex-1 overflow-y-auto p-2" id="evrakListesi">
+                    <!-- JavaScript will populate this -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Middle Column: Analiz Verileri -->
+        <section class="w-1/4 bg-white rounded-xl shadow-sm border border-slate-200 p-5 flex flex-col overflow-y-auto">
+            <div class="flex justify-between items-center mb-6">
+                <h2 class="font-bold text-slate-700 text-sm flex items-center gap-2">
+                    <svg class="w-4 h-4 text-blue-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2"></path></svg>
+                    ANALİZ EDİLEN VERİLER
+                </h2>
+                <span class="text-xs text-emerald-600 bg-emerald-50 px-2 py-1 rounded border border-emerald-200">✓ AI Çözümledi</span>
+            </div>
+
+            <div class="space-y-5">
+                <div>
+                    <label class="text-xs font-semibold text-slate-500 uppercase">Evrak Türü</label>
+                    <div class="mt-1 font-medium text-slate-800 bg-slate-50 p-2 rounded border border-slate-100" id="ui-tur">-</div>
+                </div>
+                <div>
+                    <label class="text-xs font-semibold text-slate-500 uppercase">Kategori</label>
+                    <div class="mt-1 font-medium text-slate-800 bg-slate-50 p-2 rounded border border-slate-100" id="ui-kategori">-</div>
+                </div>
+                <div>
+                    <label class="text-xs font-semibold text-slate-500 uppercase">Gönderen Kişi/Birim</label>
+                    <div class="mt-1 font-medium text-slate-800 bg-slate-50 p-2 rounded border border-slate-100" id="ui-gonderen">-</div>
+                </div>
+                <div>
+                    <label class="text-xs font-semibold text-slate-500 uppercase">Evrak Tarihi</label>
+                    <div class="mt-1 font-medium text-slate-800 bg-slate-50 p-2 rounded border border-slate-100" id="ui-tarih">-</div>
+                </div>
+                <div>
+                    <label class="text-xs font-semibold text-slate-500 uppercase">Öncelik Durumu</label>
+                    <div class="mt-2" id="ui-oncelik">
+                        <span class="px-3 py-1 rounded text-sm font-semibold bg-slate-100 text-slate-500">-</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="mt-auto pt-6">
+                <div class="bg-slate-900 rounded-lg p-4 text-white">
+                    <p class="text-xs text-slate-400 mb-1">Agent Durumu</p>
+                    <p class="font-medium text-sm">Qwen2.5 / DeBERTa Aktif</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Right Column: Oluşturulan Taslak -->
+        <section class="w-2/4 bg-white rounded-xl shadow-sm border border-slate-200 flex flex-col overflow-hidden">
+            <div class="p-4 border-b border-slate-100 bg-blue-50 flex justify-between items-center">
+                <h2 class="font-bold text-blue-800 flex items-center gap-2">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z"></path></svg>
+                    OLUŞTURULAN TASLAK
+                </h2>
+                <button class="text-xs bg-white text-blue-600 border border-blue-200 px-3 py-1 rounded hover:bg-blue-100 transition">Yeniden Üret</button>
+            </div>
+            
+            <div class="flex-1 p-6 overflow-y-auto bg-slate-50">
+                <div class="bg-white border border-slate-200 shadow-sm min-h-full p-8 rounded text-sm text-slate-800 whitespace-pre-wrap font-serif leading-relaxed" id="ui-taslak">
+                    <!-- Metin buraya gelecek -->
+                    Lütfen sol menüden incelenecek bir evrak seçin...
+                </div>
+            </div>
+
+            <div class="p-4 border-t border-slate-100 flex gap-3 justify-end bg-white">
+                <button class="px-5 py-2 rounded-lg font-medium border border-slate-300 text-slate-600 hover:bg-slate-50 transition">İptal Et</button>
+                <button class="px-5 py-2 rounded-lg font-medium border border-blue-600 text-blue-600 hover:bg-blue-50 transition">Taslağı Kaydet</button>
+                <button class="px-5 py-2 rounded-lg font-medium bg-blue-600 text-white hover:bg-blue-700 transition shadow-md">Birime Yönlendir</button>
+            </div>
+        </section>
+
+    </main>
+
+    <script>
+        // Veritabanı (YANITLAR)
+        const veritabanı = [
+            {
+                "evrak_id": "1",
+                "evrak_turu": "Mazeret İzni Dilekçesi",
+                "kategori": "HR (İnsan Kaynakları)",
+                "oncelik": "ACİL",
+                "gonderen": "AHMET YILMAZ (YAZILIM GELİŞTİRİCİ)",
+                "tarih": "01.05.2026",
+                "yanit_metni": "T.C.\nİlgili Birim: İNSAN KAYNAKLARI DAİRE BAŞKANLIĞI\n\nSayı  : 2026/HR-001\nKonu  : Mazeret İzni Dilekçesi Hk.\nTarih : 01.05.2026\n\nSayın AHMET YILMAZ (YAZILIM GELİŞTİRİCİ),\n\nİlgi: 01.05.2026 tarihli Mazeret İzni Dilekçesi.\n\nKurumumuza iletmiş olduğunuz mazeret izni talebiniz incelenmiştir. Talebiniz, 657 Sayılı DMK - Madde 104 kapsamında değerlendirilerek gerekli işlemler başlatılmıştır. \n\nSöz konusu mazeretinize ilişkin resmi doktor raporunu en kısa sürede tarafımıza ibraz etmeniz gerekmektedir.\n\nNOT: Bu evrak ACİL öncelikli olarak işleme alınmıştır.\n\nSaygılarımızla,\n\nİNSAN KAYNAKLARI DAİRE BAŞKANLIĞI\n[E-İmza Uygundur]"
+            },
+            {
+                "evrak_id": "10",
+                "evrak_turu": "Terfi/Unvan Değişikliği Talebi",
+                "kategori": "FIN (Mali İşler)",
+                "oncelik": "ORTA",
+                "gonderen": "MELTEM YILDIZ (KIDEMLİ ANALİST)",
+                "tarih": "29.05.2026",
+                "yanit_metni": "T.C.\nİlgili Birim: İK / YÖNETİM KURULU\n\nSayı  : 2026/YK-010\nKonu  : Terfi/Unvan Değişikliği Talebi Hk.\nTarih : 29.05.2026\n\nSayın MELTEM YILDIZ (KIDEMLİ ANALİST),\n\nİlgi: 29.05.2026 tarihli Terfi/Unvan Değişikliği Talebi.\n\nKurumumuza iletmiş olduğunuz terfi ve unvan değişikliği talebi incelenmiştir. Talebiniz Kurum İçi Görevde Yükselme Yönetmeliği kapsamında performans değerlendirme komisyonuna sevk edilmiştir.\n\nSüreç hakkında tarafınıza resmi kanallardan bilgi verilecektir.\n\nSaygılarımızla,\n\nİK / YÖNETİM KURULU\n[E-İmza Uygundur]"
+            },
+            {
+                "evrak_id": "11",
+                "evrak_turu": "Ücretsiz İzin Dilekçesi",
+                "kategori": "HR (İnsan Kaynakları)",
+                "oncelik": "DÜŞÜK",
+                "gonderen": "HAKAN DEMİR (MEMUR)",
+                "tarih": "30.05.2026",
+                "yanit_metni": "T.C.\nİlgili Birim: İNSAN KAYNAKLARI DAİRE BAŞKANLIĞI\n\nSayı  : 2026/HR-011\nKonu  : Ücretsiz İzin Dilekçesi Hk.\nTarih : 30.05.2026\n\nSayın HAKAN DEMİR,\n\nİlgi: 30.05.2026 tarihli Ücretsiz İzin Dilekçesi.\n\nKurumumuza iletmiş olduğunuz 6 aylık ücretsiz izin dilekçesi incelenmiştir. Talebiniz 657 Sayılı DMK - Madde 108 kapsamında değerlendirilmektedir.\n\nİşlemlerin tamamlanabilmesi için Eksik Resmi Kimlik Bilgisi beyanınızı tamamlamanız gerekmektedir.\n\nSaygılarımızla,\n\nİNSAN KAYNAKLARI DAİRE BAŞKANLIĞI\n[E-İmza Uygundur]"
+            }
+        ];
+
+        // Arayüz Elementleri
+        const listContainer = document.getElementById('evrakListesi');
+        const uiTur = document.getElementById('ui-tur');
+        const uiKategori = document.getElementById('ui-kategori');
+        const uiGonderen = document.getElementById('ui-gonderen');
+        const uiTarih = document.getElementById('ui-tarih');
+        const uiOncelik = document.getElementById('ui-oncelik');
+        const uiTaslak = document.getElementById('ui-taslak');
+
+        // Öncelik rozeti renk ayarları
+        const oncelikRenkleri = {
+            "ACİL": "bg-red-100 text-red-700 border border-red-200",
+            "YÜKSEK": "bg-orange-100 text-orange-700 border border-orange-200",
+            "ORTA": "bg-blue-100 text-blue-700 border border-blue-200",
+            "DÜŞÜK": "bg-slate-100 text-slate-700 border border-slate-200"
+        };
+
+        // Listeyi Doldur
+        function initList() {
+            veritabanı.forEach((evrak, index) => {
+                const item = document.createElement('div');
+                item.className = `p-3 mb-2 rounded-lg border cursor-pointer transition ${index === 0 ? 'bg-blue-50 border-blue-200' : 'bg-white border-slate-200 hover:bg-slate-50'}`;
+                item.innerHTML = `
+                    <div class="flex justify-between items-start mb-1">
+                        <span class="text-xs font-bold text-slate-400">ID: #${evrak.evrak_id}</span>
+                        <span class="text-[10px] font-bold px-1.5 py-0.5 rounded ${oncelikRenkleri[evrak.oncelik]}">${evrak.oncelik}</span>
+                    </div>
+                    <h3 class="text-sm font-semibold text-slate-700 mb-1 truncate">${evrak.evrak_turu}</h3>
+                    <p class="text-xs text-slate-500 truncate">${evrak.gonderen}</p>
+                `;
+                
+                item.addEventListener('click', () => {
+                    // Seçimi güncelle
+                    document.querySelectorAll('#evrakListesi > div').forEach(el => {
+                        el.classList.remove('bg-blue-50', 'border-blue-200');
+                        el.classList.add('bg-white', 'border-slate-200');
+                    });
+                    item.classList.remove('bg-white', 'border-slate-200');
+                    item.classList.add('bg-blue-50', 'border-blue-200');
+                    
+                    // Detayları göster
+                    gosterDetay(evrak);
+                });
+
+                listContainer.appendChild(item);
+            });
+
+            // İlk evrakı otomatik seç
+            if (veritabanı.length > 0) gosterDetay(veritabanı[0]);
+        }
+
+        // Detayları Ekrana Bas
+        function gosterDetay(evrak) {
+            uiTur.textContent = evrak.evrak_turu;
+            uiKategori.textContent = evrak.kategori;
+            uiGonderen.textContent = evrak.gonderen;
+            uiTarih.textContent = evrak.tarih;
+            
+            uiOncelik.innerHTML = `<span class="px-3 py-1 rounded text-sm font-bold ${oncelikRenkleri[evrak.oncelik] || oncelikRenkleri['DÜŞÜK']}">${evrak.oncelik}</span>`;
+            
+            uiTaslak.textContent = evrak.yanit_metni;
+        }
+
+        // Başlat
+        initList();
+    </script>
+</body>
+</html>
